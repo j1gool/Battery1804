@@ -1,0 +1,48 @@
+{
+    "packages": [
+        {
+            "name": "melipayamak/php",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/melipayamak/php.git",
+                "reference": "master"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://github.com/melipayamak/php/archive/master.zip",
+                "reference": "master",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Melipayamak\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Melipayamak Team",
+                    "email": "info@melipayamak.com"
+                }
+            ],
+            "description": "Melipayamak SMS API for PHP",
+            "homepage": "https://melipayamak.com",
+            "keywords": [
+                "sms",
+                "melipayamak",
+                "api",
+                "iran"
+            ],
+            "support": {
+                "source": "https://github.com/melipayamak/php"
+            }
+        }
+    ]
+}

@@ -1,0 +1,217 @@
+/**
+ * بهینه‌سازی استفاده از فضا
+ * ساختار: سایدبار 220px (ثابت) + محتوا بقیه صفحه
+ */
+
+/* تنظیم متغیرها */
+:root {
+    --sidebar-width: 220px;
+    --content-width: calc(100% - 220px);
+    --spacing-gap: 0;
+}
+
+/* سایدبار */
+.sidebar {
+    width: var(--sidebar-width) !important;
+    min-width: 220px !important;
+}
+
+/* محتوای اصلی - تمام فضای باقی‌مانده */
+.main-content {
+    margin-right: var(--sidebar-width) !important;
+    width: var(--content-width) !important;
+    max-width: var(--content-width) !important;
+    padding: 0 !important;
+}
+
+/* Content wrapper بدون padding اضافی */
+.content-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 1rem !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* جداول تمام عرض */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table-responsive table {
+    width: 100%;
+    min-width: 100%;
+}
+
+/* کارت‌ها تمام عرض */
+.card,
+.settlement-container,
+.purchase-card,
+.info-card {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Container ها بدون محدودیت */
+.container,
+.container-fluid {
+    max-width: 100% !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+}
+
+/* Grid ها responsive */
+.stats-grid,
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    width: 100%;
+}
+
+/* فرم‌ها تمام عرض */
+.form-row,
+.row {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* حذف margin های اضافی */
+.mb-4, .mb-3, .mb-2 {
+    margin-bottom: 1rem !important;
+}
+
+/* بهینه‌سازی برای صفحه‌نمایش‌های بزرگ */
+@media (min-width: 1400px) {
+    .content-wrapper {
+        padding: 1rem 2rem !important;
+    }
+    
+    .stats-grid,
+    .dashboard-stats {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    /* جداول بزرگ‌تر */
+    .table {
+        font-size: 1rem;
+    }
+    
+    .table th,
+    .table td {
+        padding: 0.875rem;
+    }
+}
+
+@media (min-width: 1920px) {
+    .content-wrapper {
+        padding: 1.5rem 3rem !important;
+    }
+    
+    .stats-grid,
+    .dashboard-stats {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+    
+    /* فونت بزرگ‌تر برای مانیتورهای بزرگ */
+    body {
+        font-size: 16px;
+    }
+    
+    .table {
+        font-size: 1.05rem;
+    }
+}
+
+/* بهینه‌سازی برای تبلت */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .content-wrapper {
+        padding: 1rem !important;
+    }
+    
+    .stats-grid,
+    .dashboard-stats {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+}
+
+/* بهینه‌سازی برای موبایل */
+@media (max-width: 767px) {
+    :root {
+        --sidebar-width: 100%;
+        --content-width: 100%;
+    }
+    
+    .main-content {
+        margin-right: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .content-wrapper {
+        padding: 0.75rem !important;
+        width: 100% !important;
+    }
+    
+    .stats-grid,
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    /* جداول scroll افقی */
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* حذف فضای خالی در صفحات خاص */
+.customers-page .content-wrapper,
+.operators-page .content-wrapper,
+.settlement-page .content-wrapper,
+.reports-page .content-wrapper,
+.invoice-page .content-wrapper {
+    padding: 1rem 1.5rem !important;
+}
+
+/* عرض کامل برای جداول مهم */
+.manager-table,
+.settlement-table,
+.history-table,
+.customer-table {
+    width: 100% !important;
+    table-layout: auto;
+}
+
+/* بهینه‌سازی modal ها */
+.modal-dialog {
+    max-width: 90vw !important;
+    margin: 1rem auto;
+}
+
+.modal-lg {
+    max-width: 95vw !important;
+}
+
+.modal-xl {
+    max-width: 98vw !important;
+}
+
+/* استفاده بهینه از فضا در فرم‌های فاکتور */
+.invoice-form .row,
+.form-row {
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
+}
+
+.invoice-form .col,
+.invoice-form [class*="col-"] {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+

@@ -1,0 +1,17 @@
+{
+    "name": "battery-1804/sms-service",
+    "description": "Melipayamak SMS Service for Battery 1804",
+    "type": "library",
+    "require": {
+        "php": ">=7.4",
+        "melipayamak/php": "1.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SMS\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

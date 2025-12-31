@@ -1,0 +1,68 @@
+# Security Settings for Battery 1804 API
+# این فایل امنیت API را تضمین می‌کند
+
+# Disable directory listing
+Options -Indexes
+
+# Allow access to PHP files (API endpoints) - must come first
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Block direct access to config files
+<FilesMatch "^(config|\.env|\.git)">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Custom error pages
+ErrorDocument 403 "Access Forbidden"
+ErrorDocument 404 "API Endpoint Not Found"
+
+# Security headers
+<IfModule mod_headers.c>
+    # Prevent clickjacking
+    Header always set X-Frame-Options "DENY"
+    
+    # XSS Protection
+    Header always set X-XSS-Protection "1; mode=block"
+    
+    # Prevent MIME sniffing
+    Header always set X-Content-Type-Options "nosniff"
+    
+    # Referrer Policy
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    
+    # Remove Server header
+    Header unset Server
+    Header unset X-Powered-By
+</IfModule>
+
+# Enable CORS for specific origins (handled in PHP, but backup here)
+<IfModule mod_headers.c>
+    # Allow from peik-1804.ir only
+    SetEnvIf Origin "^https://peik-1804\.ir$" AccessControlAllowOrigin=$0
+    Header always set Access-Control-Allow-Origin %{AccessControlAllowOrigin}e env=AccessControlAllowOrigin
+    Header always set Access-Control-Allow-Methods "POST, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Content-Type, X-API-Key"
+</IfModule>
+
+# Prevent SQL injection attempts
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Block common SQL injection patterns
+    RewriteCond %{QUERY_STRING} (\<|%3C).*script.*(\>|%3E) [NC,OR]
+    RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+    RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2})
+    RewriteRule ^(.*)$ - [F,L]
+</IfModule>
+
+# PHP Settings
+<IfModule mod_php.c>
+    php_flag display_errors Off
+    php_flag log_errors On
+    php_value error_log ../logs/php_errors.log
+</IfModule>
+

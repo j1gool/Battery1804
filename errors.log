@@ -1,0 +1,331 @@
+[2025-12-05 04:16:46] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5819, شماره فاکتور=2355
+[2025-12-05 04:16:46] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5819 ثبت شدند
+[2025-12-05 04:16:46] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5819
+[2025-12-05 04:16:46] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 04:16:46] [info] AccountingInvoiceService: Data sample - invoice_number: 2355, customer_name: مشتری تست
+[2025-12-05 04:16:46] [info] AccountingInvoiceService: Successfully synced customer ID 5819 to invoices table (Invoice ID: 272)
+[2025-12-05 04:16:46] [commission_error] خطا در پردازش کمیسیون (API): SQLSTATE[HY093]: Invalid parameter number
+[2025-12-05 04:16:46] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5819, شماره فاکتور=2355, مشتری=مشتری تست (09123456789)
+[2025-12-05 04:20:09] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5820, شماره فاکتور=2356
+[2025-12-05 04:20:09] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5820 ثبت شدند
+[2025-12-05 04:20:09] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5820
+[2025-12-05 04:20:09] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 04:20:09] [info] AccountingInvoiceService: Data sample - invoice_number: 2356, customer_name: مشتری تست
+[2025-12-05 04:20:09] [info] AccountingInvoiceService: Successfully synced customer ID 5820 to invoices table (Invoice ID: 273)
+[2025-12-05 04:20:09] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5820, شماره فاکتور=2356, مشتری=مشتری تست (09123456789)
+[2025-12-05 04:27:41] [info] Birth dates conversion completed: 4044 records converted from Gregorian to Jalali in 1.21s
+[2025-12-05 04:47:17] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5821
+[2025-12-05 04:47:17] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 04:47:17] [info] AccountingInvoiceService: Data sample - invoice_number: 2353, customer_name: س
+[2025-12-05 04:47:17] [info] AccountingInvoiceService: Successfully synced customer ID 5821 to invoices table (Invoice ID: 274)
+[2025-12-05 04:47:17] [info] pending_sales_count برای منیجر (ID: 26) به تعداد 1 به‌روزرسانی شد
+[2025-12-05 04:47:17] [commission_debug] شروع ثبت کمیسیون فروش مستقیم برای منیجر ID: 26
+[2025-12-05 04:47:17] [commission_debug] بررسی وجود CommissionService: موجود
+[2025-12-05 04:47:17] [commission_debug] سیستم کمیسیون فعال است: بله
+[2025-12-05 04:47:17] [commission_debug] فروش مستقیم - کمیسیون معرف (به منیجر): 1200000
+[2025-12-05 04:47:17] [commission_error] خطا در ثبت کمیسیون فروش مستقیم: SQLSTATE[HY093]: Invalid parameter number
+[2025-12-05 04:47:17] [commission_error] Stack trace: #0 C:\laragon\www\battery-1804\config.php(248): PDOStatement->execute(Array)
+#1 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(126): Database->query('\n        INSERT...', Array)
+#2 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(642): incrementUserWallet(Object(Database), 26, 1200000.0)
+#3 {main}
+[2025-12-05 04:47:25] [sms_success] پیامک تبریک خرید برای مشتری س ارسال شد
+[2025-12-05 04:47:30] [sms_success] پیامک امتیاز فروش مستقیم برای منیجر خانم رعیتی ارسال شد
+[2025-12-05 04:47:56] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5822
+[2025-12-05 04:47:56] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 04:47:56] [info] AccountingInvoiceService: Data sample - invoice_number: 2354, customer_name: س
+[2025-12-05 04:47:56] [info] AccountingInvoiceService: Successfully synced customer ID 5822 to invoices table (Invoice ID: 275)
+[2025-12-05 04:47:56] [commission_debug] بدون معرف - کمیسیونی تعلق نمی‌گیرد
+[2025-12-05 04:48:01] [sms_success] پیامک تبریک خرید برای مشتری س ارسال شد
+[2025-12-05 04:56:20] [user_management] منیجر جدید اضافه شد - ID: 34, نام: علی حیدری
+[2025-12-05 04:56:42] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5823
+[2025-12-05 04:56:42] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 04:56:42] [info] AccountingInvoiceService: Data sample - invoice_number: 2355, customer_name: س
+[2025-12-05 04:56:42] [info] AccountingInvoiceService: Successfully synced customer ID 5823 to invoices table (Invoice ID: 276)
+[2025-12-05 04:56:42] [info] pending_sales_count برای منیجر (ID: 34) به تعداد 1 به‌روزرسانی شد
+[2025-12-05 04:56:42] [commission_debug] شروع ثبت کمیسیون فروش مستقیم برای منیجر ID: 34
+[2025-12-05 04:56:42] [commission_debug] بررسی وجود CommissionService: موجود
+[2025-12-05 04:56:42] [commission_debug] سیستم کمیسیون فعال است: بله
+[2025-12-05 04:56:42] [commission_debug] فروش مستقیم - کمیسیون معرف (به منیجر): 1200000
+[2025-12-05 04:56:42] [commission_error] خطا در ثبت کمیسیون فروش مستقیم: SQLSTATE[HY093]: Invalid parameter number
+[2025-12-05 04:56:42] [commission_error] Stack trace: #0 C:\laragon\www\battery-1804\config.php(248): PDOStatement->execute(Array)
+#1 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(126): Database->query('\n        INSERT...', Array)
+#2 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(642): incrementUserWallet(Object(Database), 34, 1200000.0)
+#3 {main}
+[2025-12-05 04:56:42] [info] شروع عملیات background برای فاکتور 2355 (Customer ID: 5823)
+[2025-12-05 04:56:47] [sms_success] پیامک تبریک خرید برای مشتری س ارسال شد
+[2025-12-05 04:56:52] [sms_success] پیامک امتیاز فروش مستقیم برای منیجر علی حیدری ارسال شد
+[2025-12-05 04:56:52] [info] عملیات background برای فاکتور 2355 با موفقیت تکمیل شد
+[2025-12-05 13:24:36] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5824
+[2025-12-05 13:24:36] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 13:24:36] [info] AccountingInvoiceService: Data sample - invoice_number: 2353, customer_name: مشتری علی
+[2025-12-05 13:24:36] [info] AccountingInvoiceService: Successfully synced customer ID 5824 to invoices table (Invoice ID: 277)
+[2025-12-05 13:24:36] [info] pending_sales_count برای منیجر (ID: 34) به تعداد 1 به‌روزرسانی شد
+[2025-12-05 13:24:36] [commission_debug] شروع ثبت کمیسیون فروش مستقیم برای منیجر ID: 34
+[2025-12-05 13:24:36] [commission_debug] بررسی وجود CommissionService: موجود
+[2025-12-05 13:24:36] [commission_debug] سیستم کمیسیون فعال است: بله
+[2025-12-05 13:24:36] [commission_debug] فروش مستقیم - کمیسیون معرف (به منیجر): 900000
+[2025-12-05 13:24:36] [commission_error] خطا در ثبت کمیسیون فروش مستقیم: SQLSTATE[HY093]: Invalid parameter number
+[2025-12-05 13:24:36] [commission_error] Stack trace: #0 C:\laragon\www\battery-1804\config.php(248): PDOStatement->execute(Array)
+#1 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(126): Database->query('\n        INSERT...', Array)
+#2 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(642): incrementUserWallet(Object(Database), 34, 900000.0)
+#3 {main}
+[2025-12-05 13:24:36] [info] شروع عملیات background برای فاکتور 2353 (Customer ID: 5824)
+[2025-12-05 13:24:37] [sms_success] پیامک تبریک خرید برای مشتری مشتری علی ارسال شد
+[2025-12-05 13:24:38] [sms_success] پیامک امتیاز فروش مستقیم برای منیجر علی حیدری ارسال شد
+[2025-12-05 13:24:38] [info] عملیات background برای فاکتور 2353 با موفقیت تکمیل شد
+[2025-12-05 13:25:21] [sms_success] پیامک خوش‌آمدگویی با موفقیت برای معرف علی معرف (09123456785) ارسال شد
+[2025-12-05 13:25:21] [info] Referrer added: علی معرف (09123456785) assigned to manager ID 34
+[2025-12-05 13:25:42] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5825
+[2025-12-05 13:25:42] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 13:25:42] [info] AccountingInvoiceService: Data sample - invoice_number: 2354, customer_name: مشتری علی
+[2025-12-05 13:25:42] [info] AccountingInvoiceService: Successfully synced customer ID 5825 to invoices table (Invoice ID: 278)
+[2025-12-05 13:25:42] [info] pending_sales_count برای معرف (ID: 267) و منیجر (ID: 34) به تعداد 1 به‌روزرسانی شد
+[2025-12-05 13:25:42] [commission_debug] شروع ثبت کمیسیون برای معرف ID: 267
+[2025-12-05 13:25:42] [commission_debug] مسیر سرویس: C:\laragon\www\battery-1804\ajax/../Manager/services/CommissionService.php - وجود دارد: بله
+[2025-12-05 13:25:42] [commission_debug] کلاس CommissionService موجود است
+[2025-12-05 13:25:42] [commission_debug] سیستم کمیسیون فعال است: بله
+[2025-12-05 13:25:42] [error] save_invoice_new ERROR [2]: Undefined variable $referrerCommission، in C:\laragon\www\battery-1804\ajax\save_invoice_new.php:771
+[2025-12-05 13:25:42] [error] save_invoice_new ERROR [2]: Undefined variable $managerCommission، in C:\laragon\www\battery-1804\ajax\save_invoice_new.php:771
+[2025-12-05 13:25:42] [commission_debug] مقادیر محاسبه‌شده - معرف:  منیجر:  مبلغ فروش: 30000000
+[2025-12-05 13:25:42] [commission_debug] کمیسیون در جدول commissions ثبت شد
+[2025-12-05 13:25:42] [commission_error] خطا در ثبت کمیسیون: SQLSTATE[HY093]: Invalid parameter number
+[2025-12-05 13:25:42] [commission_error] Stack trace: #0 C:\laragon\www\battery-1804\config.php(248): PDOStatement->execute(Array)
+#1 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(126): Database->query('\n        INSERT...', Array)
+#2 C:\laragon\www\battery-1804\ajax\save_invoice_new.php(799): incrementUserWallet(Object(Database), 267, 900000.0)
+#3 {main}
+[2025-12-05 13:25:42] [info] شروع عملیات background برای فاکتور 2354 (Customer ID: 5825)
+[2025-12-05 13:25:43] [sms_success] پیامک تبریک خرید برای مشتری مشتری علی ارسال شد
+[2025-12-05 13:25:45] [sms_success] پیامک امتیاز معرف جدید برای معرف علی معرف ارسال شد
+[2025-12-05 13:25:45] [info] عملیات background برای فاکتور 2354 با موفقیت تکمیل شد
+[2025-12-05 13:31:57] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5826, شماره فاکتور=2353
+[2025-12-05 13:31:57] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5826 ثبت شدند
+[2025-12-05 13:31:57] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5826
+[2025-12-05 13:31:57] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 13:31:57] [info] AccountingInvoiceService: Data sample - invoice_number: 2353, customer_name: مشتری تست
+[2025-12-05 13:31:57] [info] AccountingInvoiceService: Successfully synced customer ID 5826 to invoices table (Invoice ID: 279)
+[2025-12-05 13:31:57] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5826, شماره فاکتور=2353, مشتری=مشتری تست (09123456789)
+[2025-12-05 13:43:56] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5827, شماره فاکتور=2354
+[2025-12-05 13:43:56] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5827 ثبت شدند
+[2025-12-05 13:43:56] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5827
+[2025-12-05 13:43:56] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 13:43:56] [info] AccountingInvoiceService: Data sample - invoice_number: 2354, customer_name: مشتری تست
+[2025-12-05 13:43:56] [info] AccountingInvoiceService: Successfully synced customer ID 5827 to invoices table (Invoice ID: 280)
+[2025-12-05 13:43:56] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5827, شماره فاکتور=2354, مشتری=مشتری تست (09123456789)
+[2025-12-05 13:50:57] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5828, شماره فاکتور=2355
+[2025-12-05 13:50:57] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5828 ثبت شدند
+[2025-12-05 13:50:57] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5828
+[2025-12-05 13:50:57] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 13:50:57] [info] AccountingInvoiceService: Data sample - invoice_number: 2355, customer_name: مشتری تست
+[2025-12-05 13:50:57] [info] AccountingInvoiceService: Successfully synced customer ID 5828 to invoices table (Invoice ID: 281)
+[2025-12-05 13:50:57] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5828, شماره فاکتور=2355, مشتری=مشتری تست (09123456789)
+[2025-12-05 14:31:30] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5829, شماره فاکتور=2356
+[2025-12-05 14:31:30] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5829 ثبت شدند
+[2025-12-05 14:31:30] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5829
+[2025-12-05 14:31:30] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:31:30] [info] AccountingInvoiceService: Data sample - invoice_number: 2356, customer_name: مشتری تست
+[2025-12-05 14:31:30] [info] AccountingInvoiceService: Successfully synced customer ID 5829 to invoices table (Invoice ID: 282)
+[2025-12-05 14:31:30] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5829, شماره فاکتور=2356, مشتری=مشتری تست (09123456789)
+[2025-12-05 14:32:42] [info] مشتری در battery-1804 ثبت شد: نام=مشتری تست, شماره تماس=09123456789, ID=5830, شماره فاکتور=2357
+[2025-12-05 14:32:42] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5830 ثبت شدند
+[2025-12-05 14:32:42] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5830
+[2025-12-05 14:32:42] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:32:42] [info] AccountingInvoiceService: Data sample - invoice_number: 2357, customer_name: مشتری تست
+[2025-12-05 14:32:42] [info] AccountingInvoiceService: Successfully synced customer ID 5830 to invoices table (Invoice ID: 283)
+[2025-12-05 14:32:42] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5830, شماره فاکتور=2357, مشتری=مشتری تست (09123456789)
+[2025-12-05 14:35:56] [info] مشتری در battery-1804 ثبت شد: نام=حیدری, شماره تماس=09939137367, ID=5831, شماره فاکتور=2358
+[2025-12-05 14:35:56] [warning] Customer items/used batteries sync failed (Peik invoice): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rate_per_amp' in 'field list'
+[2025-12-05 14:35:56] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5831
+[2025-12-05 14:35:56] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:35:56] [info] AccountingInvoiceService: Data sample - invoice_number: 2358, customer_name: حیدری
+[2025-12-05 14:35:56] [info] AccountingInvoiceService: Successfully synced customer ID 5831 to invoices table (Invoice ID: 284)
+[2025-12-05 14:35:56] [commission_error] خطا در پردازش کمیسیون (API): SQLSTATE[HY093]: Invalid parameter number
+[2025-12-05 14:35:57] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5831, شماره فاکتور=2358, مشتری=حیدری (09939137367)
+[2025-12-05 14:41:45] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:41:45] [error] خطا در ثبت فاکتور: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'rate_per_amp' in 'field list'
+[2025-12-05 14:41:45] [error] Stack trace: #0 C:\laragon\www\battery-1804\config.php(247): PDO->prepare('INSERT INTO cus...')
+#1 C:\laragon\www\battery-1804\services\CustomerItemService.php(60): Database->query('INSERT INTO cus...', Array)
+#2 C:\laragon\www\battery-1804\test_invoice_complete.php(503): CustomerItemService->saveUsedBatteries(5832, Array, true)
+#3 {main}
+[2025-12-05 14:46:38] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:46:38] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5833
+[2025-12-05 14:46:38] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:46:38] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:46:38] [info] AccountingInvoiceService: Successfully synced customer ID 5833 to invoices table (Invoice ID: 285)
+[2025-12-05 14:46:38] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5833
+[2025-12-05 14:47:07] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:47:07] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5834
+[2025-12-05 14:47:07] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:47:07] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:47:07] [info] AccountingInvoiceService: Successfully synced customer ID 5834 to invoices table (Invoice ID: 286)
+[2025-12-05 14:47:07] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5834
+[2025-12-05 14:52:50] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:52:50] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5835
+[2025-12-05 14:52:50] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:52:50] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:52:50] [info] AccountingInvoiceService: Successfully synced customer ID 5835 to invoices table (Invoice ID: 287)
+[2025-12-05 14:52:50] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5835
+[2025-12-05 14:52:55] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:52:55] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5836
+[2025-12-05 14:52:55] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:52:55] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:52:55] [info] AccountingInvoiceService: Successfully synced customer ID 5836 to invoices table (Invoice ID: 288)
+[2025-12-05 14:52:55] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5836
+[2025-12-05 14:53:25] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:53:25] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5837
+[2025-12-05 14:53:25] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:53:25] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:53:25] [info] AccountingInvoiceService: Successfully synced customer ID 5837 to invoices table (Invoice ID: 289)
+[2025-12-05 14:53:25] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5837
+[2025-12-05 14:53:45] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:53:45] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5838
+[2025-12-05 14:53:45] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:53:45] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:53:45] [info] AccountingInvoiceService: Successfully synced customer ID 5838 to invoices table (Invoice ID: 290)
+[2025-12-05 14:53:45] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5838
+[2025-12-05 14:53:51] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02359
+[2025-12-05 14:53:51] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5839
+[2025-12-05 14:53:51] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:53:51] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02359, customer_name: احمد محمدی تست
+[2025-12-05 14:53:51] [info] AccountingInvoiceService: Successfully synced customer ID 5839 to invoices table (Invoice ID: 291)
+[2025-12-05 14:53:51] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 5839
+[2025-12-05 14:56:57] [info] مشتری در battery-1804 ثبت شد: نام=حیدری, شماره تماس=09939137367, ID=5840, شماره فاکتور=2359
+[2025-12-05 14:56:57] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5840 ثبت شدند
+[2025-12-05 14:56:57] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5840
+[2025-12-05 14:56:57] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:56:57] [info] AccountingInvoiceService: Data sample - invoice_number: 2359, customer_name: حیدری
+[2025-12-05 14:56:57] [info] AccountingInvoiceService: Successfully synced customer ID 5840 to invoices table (Invoice ID: 292)
+[2025-12-05 14:56:57] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5840, شماره فاکتور=2359, مشتری=حیدری (09939137367)
+[2025-12-05 14:58:10] [info] مشتری در battery-1804 ثبت شد: نام=حیدری, شماره تماس=09939137367, ID=5841, شماره فاکتور=2360
+[2025-12-05 14:58:10] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5841 ثبت شدند
+[2025-12-05 14:58:10] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5841
+[2025-12-05 14:58:10] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:58:10] [info] AccountingInvoiceService: Data sample - invoice_number: 2360, customer_name: حیدری
+[2025-12-05 14:58:10] [info] AccountingInvoiceService: Successfully synced customer ID 5841 to invoices table (Invoice ID: 293)
+[2025-12-05 14:58:10] [commission_error] خطا در پردازش کمیسیون (API): SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'manager_id' cannot be null
+[2025-12-05 14:58:10] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5841, شماره فاکتور=2360, مشتری=حیدری (09939137367)
+[2025-12-05 14:59:22] [info] مشتری در battery-1804 ثبت شد: نام=حیدری, شماره تماس=09939137367, ID=5842, شماره فاکتور=2361
+[2025-12-05 14:59:22] [info] محصولات و باطری‌های فرسوده برای مشتری ID=5842 ثبت شدند
+[2025-12-05 14:59:22] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5842
+[2025-12-05 14:59:22] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-05 14:59:22] [info] AccountingInvoiceService: Data sample - invoice_number: 2361, customer_name: حیدری
+[2025-12-05 14:59:22] [info] AccountingInvoiceService: Successfully synced customer ID 5842 to invoices table (Invoice ID: 294)
+[2025-12-05 14:59:22] [info] فاکتور از پیک با موفقیت ثبت شد: مشتری ID=5842, شماره فاکتور=2361, مشتری=حیدری (09939137367)
+[2025-12-06 12:08:13] [info] LOGIN_DEBUG: input=admin, digits=
+[2025-12-06 12:08:13] [info] LOGIN_DEBUG: user_found id=1 role=admin active=1, username=admin phone= hash_prefix=$2a$ verify=no plain=no [User: 1]
+[2025-12-06 12:08:17] [info] LOGIN_DEBUG: input=admin, digits=
+[2025-12-06 12:08:17] [info] LOGIN_DEBUG: user_found id=1 role=admin active=1, username=admin phone= hash_prefix=$2a$ verify=yes plain=no [User: 1]
+[2025-12-06 12:09:00] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 5850
+[2025-12-06 12:09:00] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-06 12:09:00] [info] AccountingInvoiceService: Data sample - invoice_number: 2362, customer_name: حیدری
+[2025-12-06 12:09:00] [info] AccountingInvoiceService: Successfully synced customer ID 5850 to invoices table (Invoice ID: 295)
+[2025-12-06 12:09:00] [info] pending_sales_count برای منیجر (ID: 17) به تعداد 1 به‌روزرسانی شد
+[2025-12-06 12:09:00] [commission_debug] شروع ثبت کمیسیون فروش مستقیم برای منیجر ID: 17
+[2025-12-06 12:09:00] [commission_debug] بررسی وجود CommissionService: موجود
+[2025-12-06 12:09:00] [commission_debug] سیستم کمیسیون فعال است: خیر
+[2025-12-06 12:09:00] [info] شروع عملیات background برای فاکتور 2362 (Customer ID: 5850)
+[2025-12-06 12:09:02] [sms_success] پیامک تبریک خرید برای مشتری حیدری ارسال شد
+[2025-12-06 12:09:03] [sms_success] پیامک امتیاز فروش مستقیم برای منیجر عادل برهانی ارسال شد
+[2025-12-06 12:09:03] [info] عملیات background برای فاکتور 2362 با موفقیت تکمیل شد
+[2025-12-30 16:49:21] [info] LOGIN_DEBUG: input=admin, digits=
+[2025-12-30 16:49:21] [info] LOGIN_DEBUG: user_found id=1 role=admin active=1, username=admin phone= hash_prefix=$2a$ verify=yes plain=no [User: 1]
+[2025-12-30 16:57:59] [info] Ø´Ø±ÙˆØ¹ ØªØ³Øª Ú©Ø§Ù…Ù„ ÙØ§Ú©ØªÙˆØ± - Ø´Ù…Ø§Ø±Ù‡ ÙØ§Ú©ØªÙˆØ±: TEST02644
+[2025-12-30 16:57:59] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6124
+[2025-12-30 16:57:59] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-30 16:57:59] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: Ø§Ø­Ù…Ø¯ Ù…Ø­Ù…Ø¯ÛŒ ØªØ³Øª
+[2025-12-30 16:57:59] [info] AccountingInvoiceService: Successfully synced customer ID 6124 to invoices table (Invoice ID: 578)
+[2025-12-30 16:57:59] [info] ØªØ³Øª Ú©Ø§Ù…Ù„ ÙØ§Ú©ØªÙˆØ± Ø¨Ø§ Ù…ÙˆÙÙ‚ÛŒØª Ø§Ù†Ø¬Ø§Ù… Ø´Ø¯ - ID: 6124
+[2025-12-30 17:05:39] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-30 17:05:39] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6125
+[2025-12-30 17:05:39] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-30 17:05:39] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-30 17:05:39] [info] AccountingInvoiceService: Successfully synced customer ID 6125 to invoices table (Invoice ID: 579)
+[2025-12-30 17:05:39] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6125
+[2025-12-30 17:06:18] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-30 17:06:18] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6126
+[2025-12-30 17:06:18] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-30 17:06:18] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-30 17:06:18] [info] AccountingInvoiceService: Successfully synced customer ID 6126 to invoices table (Invoice ID: 580)
+[2025-12-30 17:06:18] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6126
+[2025-12-30 19:26:45] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-30 19:26:45] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6127
+[2025-12-30 19:26:45] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-30 19:26:45] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-30 19:26:46] [info] AccountingInvoiceService: Successfully synced customer ID 6127 to invoices table (Invoice ID: 581)
+[2025-12-30 19:26:46] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6127
+[2025-12-31 02:42:17] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:42:17] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6128
+[2025-12-31 02:42:17] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:42:17] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:42:17] [info] AccountingInvoiceService: Successfully synced customer ID 6128 to invoices table (Invoice ID: 582)
+[2025-12-31 02:42:17] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6128
+[2025-12-31 02:49:06] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:49:06] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6129
+[2025-12-31 02:49:06] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:49:06] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:49:06] [info] AccountingInvoiceService: Successfully synced customer ID 6129 to invoices table (Invoice ID: 583)
+[2025-12-31 02:49:06] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6129
+[2025-12-31 02:49:07] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:49:07] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6130
+[2025-12-31 02:49:07] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:49:07] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:49:07] [info] AccountingInvoiceService: Successfully synced customer ID 6130 to invoices table (Invoice ID: 584)
+[2025-12-31 02:49:07] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6130
+[2025-12-31 02:55:25] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:55:25] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6131
+[2025-12-31 02:55:25] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:55:25] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:55:25] [info] AccountingInvoiceService: Successfully synced customer ID 6131 to invoices table (Invoice ID: 585)
+[2025-12-31 02:55:25] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6131
+[2025-12-31 02:55:26] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6132
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Successfully synced customer ID 6132 to invoices table (Invoice ID: 586)
+[2025-12-31 02:55:26] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6132
+[2025-12-31 02:55:26] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6133
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Successfully synced customer ID 6133 to invoices table (Invoice ID: 587)
+[2025-12-31 02:55:26] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6133
+[2025-12-31 02:55:26] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6134
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:55:26] [info] AccountingInvoiceService: Successfully synced customer ID 6134 to invoices table (Invoice ID: 588)
+[2025-12-31 02:55:26] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6134
+[2025-12-31 02:58:38] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:58:38] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6135
+[2025-12-31 02:58:38] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:58:38] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:58:38] [info] AccountingInvoiceService: Successfully synced customer ID 6135 to invoices table (Invoice ID: 589)
+[2025-12-31 02:58:38] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6135
+[2025-12-31 02:58:39] [info] شروع تست کامل فاکتور - شماره فاکتور: TEST02644
+[2025-12-31 02:58:39] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6136
+[2025-12-31 02:58:39] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 02:58:39] [info] AccountingInvoiceService: Data sample - invoice_number: TEST02644, customer_name: احمد محمدی تست
+[2025-12-31 02:58:39] [info] AccountingInvoiceService: Successfully synced customer ID 6136 to invoices table (Invoice ID: 590)
+[2025-12-31 02:58:39] [info] تست کامل فاکتور با موفقیت انجام شد - ID: 6136
+[2025-12-31 03:09:55] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 03:10:10] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 03:11:50] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 03:11:50] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6137
+[2025-12-31 03:11:50] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 03:11:50] [info] AccountingInvoiceService: Data sample - invoice_number: 2644, customer_name: 123
+[2025-12-31 03:11:50] [info] AccountingInvoiceService: Successfully synced customer ID 6137 to invoices table (Invoice ID: 591)
+[2025-12-31 03:11:50] [commission_debug] بدون معرف - کمیسیونی تعلق نمی‌گیرد
+[2025-12-31 03:11:50] [info] شروع عملیات background برای فاکتور 2644 (Customer ID: 6137)
+[2025-12-31 03:12:12] [sms_warning] خطا در ارسال پیامک تبریک خرید: Invalid JSON response
+[2025-12-31 03:12:12] [info] عملیات background برای فاکتور 2644 با موفقیت تکمیل شد
+[2025-12-31 03:19:06] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 03:19:06] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6138
+[2025-12-31 03:19:06] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 03:19:06] [info] AccountingInvoiceService: Data sample - invoice_number: 2645, customer_name: 123
+[2025-12-31 03:19:06] [info] AccountingInvoiceService: Successfully synced customer ID 6138 to invoices table (Invoice ID: 592)
+[2025-12-31 03:19:06] [commission_debug] بدون معرف - کمیسیونی تعلق نمی‌گیرد
+[2025-12-31 03:19:06] [info] شروع عملیات background برای فاکتور 2645 (Customer ID: 6138)
+[2025-12-31 03:19:08] [sms_success] پیامک تبریک خرید برای مشتری 123 ارسال شد
+[2025-12-31 03:19:08] [info] عملیات background برای فاکتور 2645 با موفقیت تکمیل شد
+[2025-12-31 03:45:16] [warning] Warning: Creditor settlement incomplete for customer ID 6138. Remaining: 200000
+[2025-12-31 03:45:23] [warning] Warning: Creditor settlement incomplete for customer ID 6138. Remaining: 200000
+[2025-12-31 03:45:40] [warning] Warning: Creditor settlement incomplete for customer ID 6138. Remaining: 200000

@@ -1,0 +1,30 @@
+﻿# Robots.txt Ø¨Ø±Ø§ÛŒ Ø³Ø§ÛŒØª battery-1804.ir
+# Ø³ÛŒØ³ØªÙ… Ù…Ø¯ÛŒØ±ÛŒØª Ù…Ø´ØªØ±ÛŒ - Ø¨Ø§Ø·Ø±ÛŒ Ø³ÛŒØ§Ø± 1804
+# Ù‚Ø§Ø¨Ù„ Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø¯Ø± Ù…Ø­ÛŒØ· Ù„ÙˆÚ©Ø§Ù„ Ùˆ Ø³Ø±ÙˆØ±
+
+User-agent: *
+Allow: /
+
+# Ù…Ù…Ù†ÙˆØ¹ÛŒØª Ø¯Ø³ØªØ±Ø³ÛŒ Ø¨Ù‡ ÙÙˆÙ„Ø¯Ø±Ù‡Ø§ÛŒ Ø­Ø³Ø§Ø³
+Disallow: /logs/
+Disallow: /tests/
+Disallow: /config.php
+Disallow: /*.log
+Disallow: /*.sql
+Disallow: /test_domain.php
+
+# Ù…Ù…Ù†ÙˆØ¹ÛŒØª Ø¯Ø³ØªØ±Ø³ÛŒ Ø¨Ù‡ ÙØ§ÛŒÙ„â€ŒÙ‡Ø§ÛŒ Ù…Ø¯ÛŒØ±ÛŒØªÛŒ
+Disallow: /phpinfo.php
+Disallow: /cron/
+
+# Ø§Ø¬Ø§Ø²Ù‡ Ø¯Ø³ØªØ±Ø³ÛŒ Ø¨Ù‡ ÙØ§ÛŒÙ„â€ŒÙ‡Ø§ÛŒ Ø¹Ù…ÙˆÙ…ÛŒ
+Allow: /css/
+Allow: /js/
+Allow: /favicon.ico
+
+# ØªÙ†Ø¸ÛŒÙ…Ø§Øª Ø§Ø¶Ø§ÙÛŒ
+Crawl-delay: 1
+
+# Sitemap (Ø§Ú¯Ø± Ø¯Ø± Ø¢ÛŒÙ†Ø¯Ù‡ Ø§ÛŒØ¬Ø§Ø¯ Ø´ÙˆØ¯)
+# Sitemap: http://battery-1804.test/sitemap.xml
+

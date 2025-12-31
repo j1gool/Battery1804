@@ -1,0 +1,462 @@
+/* مودال عمومی آبی-سفید مینیمال و صنعتی */
+/* سیستم مدیریت مشتری - باطری سیار 1804 */
+
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css');
+
+/* حذف backdrop مودال */
+.modal-backdrop {
+    display: none !important;
+}
+
+/* Overlay تیره و بدون رنگ سفید */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(9, 66, 81, 0.55); /* آبی تیره نیمه‌شفاف */
+    backdrop-filter: blur(4px); /* بلور نرم پس‌زمینه */
+    -webkit-backdrop-filter: blur(4px);
+    display: none;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 99999 !important;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+
+/* حالت فعال */
+.modal-overlay.active,
+.modal-overlay[style*="display: flex"] {
+    display: flex !important;
+    opacity: 1 !important;
+    pointer-events: all !important;
+}
+
+/* باکس اصلی مودال */
+.modal-overlay .modal-container,
+#editInvoicesModal .modal-container,
+.modal-container:not(.quick-add-referrer),
+#settleAccountModal .modal-container {
+    background: #ffffff !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.25) !important;
+    width: 420px !important;
+    max-width: 90vw !important;
+    font-family: 'Vazir', sans-serif !important;
+    transform: scale(0.95) !important;
+    opacity: 0 !important;
+    transition: all 0.25s ease-out !important;
+    animation: fadeScaleIn 0.25s ease-out !important;
+    position: relative !important;
+    z-index: 100000 !important;
+    display: block !important;
+    margin: auto !important;
+}
+
+/* فعال‌سازی انیمیشن */
+.modal-overlay.active .modal-container,
+.modal-overlay[style*="display: flex"] .modal-container,
+.modal-overlay.active .modal-container,
+#editInvoicesModal.active .modal-container,
+#editInvoicesModal[style*="display: flex"] .modal-container,
+#settleAccountModal.active .modal-container,
+#settleAccountModal[style*="display: flex"] .modal-container {
+    transform: scale(1) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+    background: #ffffff !important;
+}
+
+/* اطمینان از نمایش container حتی بدون active class */
+.modal-overlay .modal-container,
+#editInvoicesModal .modal-container,
+.modal-container:not(.quick-add-referrer),
+#settleAccountModal .modal-container {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: scale(1) !important;
+    position: relative !important;
+    margin: auto !important;
+}
+
+/* استایل خاص برای settleAccountModal */
+#settleAccountModal {
+    display: none !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+}
+
+#settleAccountModal.active,
+#settleAccountModal[style*="display: flex"] {
+    display: flex !important;
+    opacity: 1 !important;
+    pointer-events: all !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#settleAccountModal .modal-container {
+    margin: 0 auto !important;
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: scale(1) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* ناحیه سربرگ مودال */
+.modal-header {
+    background-color: #094251; /* رنگ برند تو */
+    color: #ffffff;
+    padding: 14px 20px;
+    font-family: "Vazir", sans-serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 14px;
+}
+
+.modal-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+    font-family: 'Vazir', sans-serif;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.modal-close:hover {
+    color: #e8f6f9;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* محتوای داخلی */
+.modal-body {
+    padding: 18px 22px;
+    background: #f9fafb;
+    margin: 0;
+}
+
+/* فیلدهای ورودی */
+.modal-input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border: 1px solid rgba(9, 66, 81, 0.25);
+    border-radius: 6px;
+    outline: none;
+    font-family: 'Vazir', sans-serif;
+    font-size: 0.9rem;
+    transition: border-color 0.2s ease;
+    background: #ffffff;
+    color: #333333;
+}
+
+.modal-input:focus {
+    border-color: #094251;
+    box-shadow: 0 0 0 2px rgba(9, 66, 81, 0.1);
+}
+
+.modal-input.is-invalid {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.1);
+}
+
+.modal-input.is-valid {
+    border-color: #28a745;
+    box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.1);
+}
+
+/* برچسب‌ها */
+.modal-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 4px;
+    color: #333333;
+    display: block;
+    font-family: 'Vazir', sans-serif;
+}
+
+.modal-label .required {
+    color: #dc3545;
+    margin-right: 4px;
+}
+
+.modal-label .optional {
+    color: #6c757d;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+/* راهنما */
+.modal-help {
+    font-size: 0.75rem;
+    color: #6c757d;
+    margin-top: 1px;
+    margin-bottom: 4px;
+    font-family: 'Vazir', sans-serif;
+}
+
+/* پیام خطا */
+.modal-error {
+    font-size: 0.8rem;
+    color: #dc3545;
+    margin-top: 2px;
+    font-weight: 500;
+    font-family: 'Vazir', sans-serif;
+}
+
+/* دکمه‌ها */
+.modal-btn {
+    background-color: #094251;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    font-family: 'Vazir', sans-serif;
+    font-size: 0.9rem;
+    width: 100%;
+    margin-top: 6px;
+}
+
+.modal-btn:hover {
+    background-color: #0b5c83;
+    transform: translateY(-1px);
+}
+
+.modal-btn:active {
+    transform: translateY(0);
+}
+
+.modal-btn:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.modal-btn-secondary {
+    background-color: transparent;
+    color: #094251;
+    border: 1px solid #094251;
+}
+
+.modal-btn-secondary:hover {
+    background-color: #094251;
+    color: #ffffff;
+}
+
+/* دکمه‌ها پایین مودال */
+.modal-footer {
+    padding: 14px 22px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    background: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 0;
+    padding-top: 14px;
+}
+
+.modal-footer .modal-info {
+    font-size: 0.8rem;
+    color: #6c757d;
+    font-style: italic;
+    font-family: 'Vazir', sans-serif;
+}
+
+.modal-footer .modal-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.modal-footer .modal-actions .modal-btn {
+    width: auto;
+    margin: 0;
+    padding: 6px 12px;
+}
+
+/* استایل‌های اضافی برای انواع مختلف مودال */
+.modal-success .modal-container {
+    border-top: 3px solid #28a745;
+}
+
+.modal-warning .modal-container {
+    border-top: 3px solid #ffc107;
+}
+
+.modal-danger .modal-container {
+    border-top: 3px solid #dc3545;
+}
+
+.modal-info .modal-container {
+    border-top: 3px solid #17a2b8;
+}
+
+/* استایل برای input های تلفن */
+.modal-input[type="tel"] {
+    direction: ltr;
+    text-align: left;
+}
+
+/* استایل placeholder */
+.modal-input::placeholder {
+    color: #adb5bd;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* انیمیشن‌های اضافی */
+@keyframes modalSlideIn {
+    from {
+        transform: scale(0.96) translateY(-10px);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-overlay.active .modal-container {
+    animation: modalSlideIn 0.25s ease-out;
+}
+
+/* بهبود responsive */
+@media (max-width: 576px) {
+    .modal-container {
+        width: 95%;
+        padding: 16px;
+        margin: 10px;
+    }
+    
+    .modal-title {
+        font-size: 1rem;
+    }
+    
+    .modal-input {
+        padding: 6px 8px;
+        font-size: 0.85rem;
+    }
+    
+    .modal-btn {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .modal-footer {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+    
+    .modal-footer .modal-actions {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* استایل برای loading state */
+.modal-loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.modal-loading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border-radius: 12px;
+}
+
+.modal-loading::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #094251;
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    z-index: 11;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* انیمیشن نرم باز شدن */
+@keyframes fadeScaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* استایل برای فرم‌ها */
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+/* استایل برای دکمه‌های کوچک */
+.modal-btn-sm {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+/* استایل برای دکمه‌های بزرگ */
+.modal-btn-lg {
+    padding: 12px 20px;
+    font-size: 1rem;
+}

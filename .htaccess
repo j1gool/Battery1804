@@ -1,0 +1,26 @@
+# تنظیمات ساده Apache برای پروژه باطری سیار 1804
+RewriteEngine On
+
+# تنظیمات امنیتی
+Options -Indexes
+
+# تنظیمات فایل‌های حساس
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.log">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "*.sql">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# تنظیمات صفحات خطا
+ErrorDocument 403 /403.php
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php

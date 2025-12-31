@@ -1,0 +1,39 @@
+# Allow access to PHP files in ajax directory
+# Compatible with both Apache 2.2 and 2.4
+<FilesMatch "\.php$">
+    # Apache 2.2 syntax
+    <IfModule !mod_authz_core.c>
+        Order Allow,Deny
+        Allow from all
+    </IfModule>
+    # Apache 2.4 syntax
+    <IfModule mod_authz_core.c>
+        Require all granted
+    </IfModule>
+</FilesMatch>
+
+# Disable directory listing
+Options -Indexes
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Disable mod_security for this directory (if mod_security allows it)
+# Note: This may not work if mod_security is configured at server level
+<IfModule mod_security.c>
+    # Try to disable mod_security for this directory
+    SecRuleEngine Off
+</IfModule>
+
+# Allow POST requests with numeric referral codes (8000, 1000, etc.)
+# This prevents false positives from security rules
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Allow POST requests to save_invoice_new.php
+    RewriteCond %{REQUEST_METHOD} ^POST$
+    RewriteCond %{REQUEST_URI} save_invoice_new\.php$
+    RewriteRule ^ - [L]
+</IfModule>
+

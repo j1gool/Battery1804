@@ -1,0 +1,93 @@
+/**
+ * استایل‌های سایدبار
+ * سایدبار فشرده با فونت‌های بزرگ‌تر
+ */
+
+/* سایدبار فشرده‌تر */
+.sidebar {
+    width: var(--sidebar-width, 240px) !important;
+    min-width: 220px;
+    max-width: 260px;
+}
+
+/* فونت‌های بزرگ‌تر برای سایدبار */
+.sidebar-brand {
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    padding: 1rem !important;
+}
+
+.sidebar-header {
+    font-size: 1rem !important;
+}
+
+/* منوهای سایدبار با فونت بزرگ‌تر */
+.sidebar ul li a,
+.sidebar nav a,
+.sidebar .menu-item,
+.sidebar .nav-link {
+    font-size: 0.95rem !important;
+    padding: 0.75rem 1rem !important;
+    font-weight: 500 !important;
+}
+
+.sidebar ul li a i,
+.sidebar nav a i {
+    font-size: 1.1rem !important;
+    margin-left: 0.75rem !important;
+    width: 20px !important;
+}
+
+/* فونت بزرگ‌تر برای عناوین */
+.sidebar h3,
+.sidebar h4,
+.sidebar .sidebar-title {
+    font-size: 1rem !important;
+}
+
+/* حذف padding های اضافی در سایدبار */
+.sidebar-menu {
+    padding: 0.5rem 0 !important;
+}
+
+.sidebar ul {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.sidebar ul li {
+    margin-bottom: 0.25rem !important;
+}
+
+/* Responsive - موبایل */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 280px !important;
+        min-width: 280px !important;
+    }
+}
+
+/* Responsive - مانیتورهای کوچک */
+@media (min-width: 769px) and (max-width: 1919px) {
+    .sidebar {
+        width: var(--sidebar-width, 240px) !important;
+    }
+}
+
+@media (min-width: 1920px) {
+    .sidebar {
+        width: var(--sidebar-width, 260px) !important;
+    }
+    
+    .sidebar ul li a,
+    .sidebar nav a {
+        font-size: 1rem !important;
+    }
+}
+
+@media (min-width: 1200px) {
+    .sidebar {
+        width: 11% !important;
+    }
+}
+

@@ -1,0 +1,95 @@
+/* استایل‌های فیلد تاریخ گارانتی */
+.warranty-date-field {
+    position: relative;
+}
+
+.warranty-date-field .form-control {
+    font-family: 'Vazir', 'Tahoma', sans-serif;
+    direction: rtl;
+    text-align: right;
+    font-size: 14px;
+    padding: 8px 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.warranty-date-field .form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+.warranty-date-field .form-control.error {
+    border-color: #dc3545;
+    background-color: #fff5f5;
+}
+
+.warranty-date-field .form-control.success {
+    border-color: #28a745;
+    background-color: #f8fff8;
+}
+
+.warranty-date-field .date-format-hint {
+    font-size: 11px;
+    color: #6c757d;
+    margin-top: 2px;
+    text-align: right;
+    display: block;
+}
+
+.warranty-date-field .date-format-hint.show {
+    display: block;
+}
+
+.warranty-date-field .date-format-hint.hide {
+    display: none;
+}
+
+/* انیمیشن برای تغییرات */
+.warranty-date-field .form-control {
+    transition: all 0.2s ease-in-out;
+}
+
+/* استایل برای حالت loading */
+.warranty-date-field.loading .form-control {
+    background-color: #f8f9fa;
+    border-color: #ced4da;
+}
+
+/* استایل برای placeholder */
+.warranty-date-field .form-control::placeholder {
+    color: #adb5bd;
+    font-style: italic;
+}
+
+/* استایل برای نمایش تاریخ فرمت شده */
+.warranty-date-field .form-control.formatted {
+    font-weight: 500;
+    color: #495057;
+}
+
+/* استایل برای نمایش خطا */
+.warranty-date-field .error-message {
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 2px;
+    display: none;
+}
+
+.warranty-date-field .error-message.show {
+    display: block;
+}
+
+/* استایل برای نمایش موفقیت */
+.warranty-date-field .success-message {
+    color: #28a745;
+    font-size: 12px;
+    margin-top: 2px;
+    display: none;
+}
+
+.warranty-date-field .success-message.show {
+    display: block;
+}
