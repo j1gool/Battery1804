@@ -846,3 +846,124 @@ Params: []
                             )
                         
 Params: {"customer_id":"5841","referrer_id":268,"sale_amount":5000000,"referrer_commission":150000}
+[2025-12-31 06:11:11] خطا در اجرای کوئری: SQLSTATE[HY093]: Invalid parameter number
+کوئری: 
+        SELECT 
+            id,
+            name,
+            phone,
+            national_id,
+            address,
+            invoice_number,
+            purchase_date,
+            warranty_date,
+            new_battery_type,
+            new_battery_ampere,
+            battery_serial_number,
+            total_amount,
+            discount_amount,
+            payment_cash,
+            payment_card,
+            payment_check,
+            payment_credit,
+            used_battery_received,
+            used_battery_desc,
+            notes,
+            created_at
+        FROM customers
+        WHERE phone = :phone
+           OR TRIM(phone) = :phone
+        ORDER BY purchase_date DESC, created_at DESC
+    
+Params: {"phone":"09140736381"}
+[2025-12-31 06:11:11] خطا در اجرای کوئری: SQLSTATE[HY093]: Invalid parameter number
+کوئری: 
+        SELECT 
+            id,
+            name,
+            phone,
+            national_id,
+            address,
+            invoice_number,
+            purchase_date,
+            warranty_date,
+            new_battery_type,
+            new_battery_ampere,
+            battery_serial_number,
+            total_amount,
+            discount_amount,
+            payment_cash,
+            payment_card,
+            payment_check,
+            payment_credit,
+            used_battery_received,
+            used_battery_desc,
+            notes,
+            created_at
+        FROM customers
+        WHERE phone = :phone
+           OR TRIM(phone) = :phone
+        ORDER BY purchase_date DESC, created_at DESC
+    
+Params: {"phone":"09140736381"}
+[2025-12-31 06:11:46] خطا در اجرای کوئری: SQLSTATE[HY093]: Invalid parameter number
+کوئری: 
+        SELECT 
+            id,
+            name,
+            phone,
+            national_id,
+            address,
+            invoice_number,
+            purchase_date,
+            warranty_date,
+            new_battery_type,
+            new_battery_ampere,
+            battery_serial_number,
+            total_amount,
+            discount_amount,
+            payment_cash,
+            payment_card,
+            payment_check,
+            payment_credit,
+            used_battery_received,
+            used_battery_desc,
+            notes,
+            created_at
+        FROM customers
+        WHERE phone = :phone
+           OR TRIM(phone) = :phone
+        ORDER BY purchase_date DESC, created_at DESC
+    
+Params: {"phone":"09140736381"}
+[2025-12-31 11:00:38] خطا در اجرای کوئری: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'new_battery_ampere' at row 1
+کوئری: 
+            INSERT INTO customers (
+                name, phone, national_id, birth_date, address, purchase_date, warranty_date, 
+                referrer_id, operator_id, referrer_name, organization_id, invoice_number, 
+                new_battery_ampere, new_battery_type, battery_serial, 
+                used_battery_ampere, used_battery_type, used_battery_desc, used_battery_received, 
+                total_amount, settlement_adjustment, discount_amount, payment_cash, payment_card, payment_check, 
+                payment_credit, credit_due_date, credit_notes, notes,
+                check_1_amount, check_1_bank_name, check_1_branch_code, check_1_received_date, check_1_due_date, check_1_serial_number, check_1_sayadi_id, check_1_account_number,
+                check_2_amount, check_2_bank_name, check_2_branch_code, check_2_received_date, check_2_due_date, check_2_serial_number, check_2_sayadi_id, check_2_account_number,
+                check_3_amount, check_3_bank_name, check_3_branch_code, check_3_received_date, check_3_due_date, check_3_serial_number, check_3_sayadi_id, check_3_account_number,
+                check_4_amount, check_4_bank_name, check_4_branch_code, check_4_received_date, check_4_due_date, check_4_serial_number, check_4_sayadi_id, check_4_account_number,
+                check_5_amount, check_5_bank_name, check_5_branch_code, check_5_received_date, check_5_due_date, check_5_serial_number, check_5_sayadi_id, check_5_account_number,
+                created_at
+            ) VALUES (
+                :name, :phone, :nationalId, :birthDate, :address, :purchaseDate, :warrantyDate,
+                :referrerId, :operatorId, :referrerName, :organizationId, :invoiceNumber,
+                :newBatteryAmpere, :newBatteryType, :batterySerialNumber,
+                :usedBatteryAmpere, :usedBatteryType, :usedBatteryDesc, :usedBatteryReceived,
+                :totalAmount, :settlementAdjustment, :discountAmount, :paymentCash, :paymentCard, :paymentCheck,
+                :paymentCredit, :creditDueDate, :creditNotes, :notes,
+                :check_1_amount, :check_1_bank_name, :check_1_branch_code, :check_1_received_date, :check_1_due_date, :check_1_serial_number, :check_1_sayadi_id, :check_1_account_number,
+                :check_2_amount, :check_2_bank_name, :check_2_branch_code, :check_2_received_date, :check_2_due_date, :check_2_serial_number, :check_2_sayadi_id, :check_2_account_number,
+                :check_3_amount, :check_3_bank_name, :check_3_branch_code, :check_3_received_date, :check_3_due_date, :check_3_serial_number, :check_3_sayadi_id, :check_3_account_number,
+                :check_4_amount, :check_4_bank_name, :check_4_branch_code, :check_4_received_date, :check_4_due_date, :check_4_serial_number, :check_4_sayadi_id, :check_4_account_number,
+                :check_5_amount, :check_5_bank_name, :check_5_branch_code, :check_5_received_date, :check_5_due_date, :check_5_serial_number, :check_5_sayadi_id, :check_5_account_number,
+                NOW()
+            )
+        
+Params: {"name":"\u0639\u0644\u06cc","phone":"09123456789","nationalId":null,"birthDate":null,"address":"\u06cc\u0632\u062f \u0628\u0644\u0648\u0627\u0631 \u0645\u062f\u0631\u0633 \u062e\u06cc\u0627\u0628\u0627\u0646 \u0633\u0646\u062a\u0648 \u0645\u06cc\u062b\u0627\u0642 3","purchaseDate":"1404\/10\/10","warrantyDate":null,"referrerId":null,"operatorId":null,"referrerName":"","organizationId":null,"invoiceNumber":"2644","newBatteryAmpere":"","newBatteryType":"\u0628\u0631\u0646\u0627","batterySerialNumber":"","usedBatteryAmpere":null,"usedBatteryType":null,"usedBatteryDesc":null,"usedBatteryReceived":0,"totalAmount":5000000,"settlementAdjustment":0,"discountAmount":0,"paymentCash":"5000000","paymentCard":0,"paymentCheck":0,"paymentCredit":0,"creditDueDate":null,"creditNotes":"","notes":"","check_1_amount":0,"check_1_bank_name":"","check_1_branch_code":"","check_1_serial_number":"","check_1_sayadi_id":"","check_1_account_number":"","check_1_received_date":null,"check_1_due_date":null,"check_2_amount":0,"check_2_bank_name":"","check_2_branch_code":"","check_2_serial_number":"","check_2_sayadi_id":"","check_2_account_number":"","check_2_received_date":null,"check_2_due_date":null,"check_3_amount":0,"check_3_bank_name":"","check_3_branch_code":"","check_3_serial_number":"","check_3_sayadi_id":"","check_3_account_number":"","check_3_received_date":null,"check_3_due_date":null,"check_4_amount":0,"check_4_bank_name":"","check_4_branch_code":"","check_4_serial_number":"","check_4_sayadi_id":"","check_4_account_number":"","check_4_received_date":null,"check_4_due_date":null,"check_5_amount":0,"check_5_bank_name":"","check_5_branch_code":"","check_5_serial_number":"","check_5_sayadi_id":"","check_5_account_number":"","check_5_received_date":null,"check_5_due_date":null}

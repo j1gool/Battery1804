@@ -329,3 +329,37 @@
 [2025-12-31 03:45:16] [warning] Warning: Creditor settlement incomplete for customer ID 6138. Remaining: 200000
 [2025-12-31 03:45:23] [warning] Warning: Creditor settlement incomplete for customer ID 6138. Remaining: 200000
 [2025-12-31 03:45:40] [warning] Warning: Creditor settlement incomplete for customer ID 6138. Remaining: 200000
+[2025-12-31 06:07:26] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 06:07:26] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6139
+[2025-12-31 06:07:26] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 06:07:26] [info] AccountingInvoiceService: Data sample - invoice_number: 2644, customer_name: علی حیدری
+[2025-12-31 06:07:26] [info] AccountingInvoiceService: Successfully synced customer ID 6139 to invoices table (Invoice ID: 593)
+[2025-12-31 06:07:26] [commission_debug] بدون معرف - کمیسیونی تعلق نمی‌گیرد
+[2025-12-31 06:07:26] [info] شروع عملیات background برای فاکتور 2644 (Customer ID: 6139)
+[2025-12-31 06:07:27] [sms_success] پیامک تبریک خرید برای مشتری علی حیدری ارسال شد
+[2025-12-31 06:07:27] [info] عملیات background برای فاکتور 2644 با موفقیت تکمیل شد
+[2025-12-31 11:00:38] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 11:00:38] [error] Invoice save error: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'new_battery_ampere' at row 1
+[2025-12-31 11:00:47] [debug] save_invoice_new: referrer_id_raw=''
+[2025-12-31 11:00:47] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6140
+[2025-12-31 11:00:47] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 11:00:47] [info] AccountingInvoiceService: Data sample - invoice_number: 2644, customer_name: علی
+[2025-12-31 11:00:47] [info] AccountingInvoiceService: Successfully synced customer ID 6140 to invoices table (Invoice ID: 594)
+[2025-12-31 11:00:47] [commission_debug] بدون معرف - کمیسیونی تعلق نمی‌گیرد
+[2025-12-31 11:00:47] [info] شروع عملیات background برای فاکتور 2644 (Customer ID: 6140)
+[2025-12-31 11:01:08] [sms_warning] خطا در ارسال پیامک تبریک خرید: Invalid JSON response
+[2025-12-31 11:01:08] [info] عملیات background برای فاکتور 2644 با موفقیت تکمیل شد
+[2025-12-31 14:17:16] [info] Ù…Ø´ØªØ±ÛŒ Ø¯Ø± battery-1804 Ø«Ø¨Øª Ø´Ø¯: Ù†Ø§Ù…=حیدری, Ø´Ù…Ø§Ø±Ù‡ ØªÙ…Ø§Ø³=09939137367, ID=6141, Ø´Ù…Ø§Ø±Ù‡ ÙØ§Ú©ØªÙˆØ±=2645
+[2025-12-31 14:17:16] [info] Ù…Ø­ØµÙˆÙ„Ø§Øª Ùˆ Ø¨Ø§Ø·Ø±ÛŒâ€ŒÙ‡Ø§ÛŒ ÙØ±Ø³ÙˆØ¯Ù‡ Ø¨Ø±Ø§ÛŒ Ù…Ø´ØªØ±ÛŒ ID=6141 Ø«Ø¨Øª Ø´Ø¯Ù†Ø¯
+[2025-12-31 14:17:16] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6141
+[2025-12-31 14:17:16] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 14:17:16] [info] AccountingInvoiceService: Data sample - invoice_number: 2645, customer_name: حیدری
+[2025-12-31 14:17:16] [info] AccountingInvoiceService: Successfully synced customer ID 6141 to invoices table (Invoice ID: 595)
+[2025-12-31 14:17:16] [info] ÙØ§Ú©ØªÙˆØ± Ø§Ø² Ù¾ÛŒÚ© Ø¨Ø§ Ù…ÙˆÙÙ‚ÛŒØª Ø«Ø¨Øª Ø´Ø¯: Ù…Ø´ØªØ±ÛŒ ID=6141, Ø´Ù…Ø§Ø±Ù‡ ÙØ§Ú©ØªÙˆØ±=2645, Ù…Ø´ØªØ±ÛŒ=حیدری (09939137367)
+[2025-12-31 14:20:36] [info] Ù…Ø´ØªØ±ÛŒ Ø¯Ø± battery-1804 Ø«Ø¨Øª Ø´Ø¯: Ù†Ø§Ù…=حیدری, Ø´Ù…Ø§Ø±Ù‡ ØªÙ…Ø§Ø³=09939137367, ID=6142, Ø´Ù…Ø§Ø±Ù‡ ÙØ§Ú©ØªÙˆØ±=2646
+[2025-12-31 14:20:36] [info] Ù…Ø­ØµÙˆÙ„Ø§Øª Ùˆ Ø¨Ø§Ø·Ø±ÛŒâ€ŒÙ‡Ø§ÛŒ ÙØ±Ø³ÙˆØ¯Ù‡ Ø¨Ø±Ø§ÛŒ Ù…Ø´ØªØ±ÛŒ ID=6142 Ø«Ø¨Øª Ø´Ø¯Ù†Ø¯
+[2025-12-31 14:20:36] [info] AccountingInvoiceService: Attempting to insert invoice for customer ID 6142
+[2025-12-31 14:20:36] [info] AccountingInvoiceService: Columns: customer_id, item_index, invoice_number, customer_name, phone, battery_new_amps, battery_old_amps, battery_old_price, date_gregorian, payment_cash, payment_card_to_card, payment_pos, payment_cheque_sayadi, payment_credit_note, status, source, accountant_seen, exported_at
+[2025-12-31 14:20:36] [info] AccountingInvoiceService: Data sample - invoice_number: 2646, customer_name: حیدری
+[2025-12-31 14:20:36] [info] AccountingInvoiceService: Successfully synced customer ID 6142 to invoices table (Invoice ID: 596)
+[2025-12-31 14:20:36] [info] ÙØ§Ú©ØªÙˆØ± Ø§Ø² Ù¾ÛŒÚ© Ø¨Ø§ Ù…ÙˆÙÙ‚ÛŒØª Ø«Ø¨Øª Ø´Ø¯: Ù…Ø´ØªØ±ÛŒ ID=6142, Ø´Ù…Ø§Ø±Ù‡ ÙØ§Ú©ØªÙˆØ±=2646, Ù…Ø´ØªØ±ÛŒ=حیدری (09939137367)

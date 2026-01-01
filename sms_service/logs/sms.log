@@ -255,3 +255,5 @@
 [2025-12-06 12:09:03] SEND | TO:09162582938 | BodyID:362838 | Args:["عادل برهانی"] | Result:{"recId":5659110262752966256,"status":"ارسال موفق بود"} | CurlError:
 [2025-12-31 03:12:12] SEND | TO:09140736381 | BodyID:358357 | Args:["123"] | Result:{"error":"Invalid JSON response","raw":""} | CurlError:
 [2025-12-31 03:19:08] SEND | TO:09140736381 | BodyID:358357 | Args:["123"] | Result:{"recId":5507697090912458753,"status":"ارسال موفق بود"} | CurlError:
+[2025-12-31 06:07:27] SEND | TO:09140736381 | BodyID:358357 | Args:["علی حیدری"] | Result:{"recId":4679766541867585342,"status":"ارسال موفق بود"} | CurlError:
+[2025-12-31 11:01:08] SEND | TO:09123456789 | BodyID:358357 | Args:["علی"] | Result:{"error":"Invalid JSON response","raw":""} | CurlError:

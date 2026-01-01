@@ -7,8 +7,8 @@
  * Endpoint: POST /api/customer_warranties.php
  * 
  * Parameters:
- *   - national_code: Ú©Ø¯ Ù…Ù„ÛŒ Ù…Ø´ØªØ±ÛŒ (required)
- *   - api_key: Ú©Ù„ÛŒØ¯ API Ø¨Ø±Ø§ÛŒ Ø§Ø­Ø±Ø§Ø² Ù‡ÙˆÛŒØª (required)
+ *   - phone: شماره موبایل مشتری (required)
+ *   - api_key: کلید API برای احراز هویت (required)
  * 
  * Response: JSON
  */
@@ -83,10 +83,10 @@ function logApiRequest($data) {
     $logFile = $apiConfig['logging']['path'];
     $timestamp = date('Y-m-d H:i:s');
     $logData = sprintf(
-        "[%s] IP: %s | National Code: %s | Status: %s | User-Agent: %s\n",
+        "[%s] IP: %s | Phone: %s | Status: %s | User-Agent: %s\n",
         $timestamp,
         $_SERVER['REMOTE_ADDR'] ?? 'unknown',
-        $data['national_code'] ?? 'N/A',
+        $data['phone'] ?? 'N/A',
         $data['status'] ?? 'unknown',
         $_SERVER['HTTP_USER_AGENT'] ?? 'unknown'
     );
@@ -226,7 +226,7 @@ if ($apiConfig['rate_limit']['enabled']) {
         header('X-RateLimit-Reset: ' . $rateCheck['reset_at']);
         
         logApiRequest([
-            'national_code' => 'N/A',
+            'phone' => 'N/A',
             'status' => 'rate_limited'
         ]);
         
@@ -245,7 +245,7 @@ $apiKey = $data['api_key'] ?? $_SERVER['HTTP_X_API_KEY'] ?? '';
 
 if (empty($apiKey) || !validateApiKey($apiKey)) {
     logApiRequest([
-        'national_code' => $data['national_code'] ?? 'N/A',
+        'phone' => $data['phone'] ?? 'N/A',
         'status' => 'unauthorized'
     ]);
     
@@ -257,37 +257,40 @@ if (empty($apiKey) || !validateApiKey($apiKey)) {
     exit;
 }
 
-// Ø¨Ø±Ø±Ø³ÛŒ Ú©Ø¯ Ù…Ù„ÛŒ
-$nationalCode = isset($data['national_code']) ? trim($data['national_code']) : '';
+// بررسی شماره موبایل
+$phone = isset($data['phone']) ? trim($data['phone']) : '';
 
-if (empty($nationalCode)) {
+if (empty($phone)) {
     logApiRequest([
-        'national_code' => 'empty',
+        'phone' => 'empty',
         'status' => 'bad_request'
     ]);
     
     http_response_code(400);
     echo json_encode([
         'success' => false,
-        'message' => 'Ú©Ø¯ Ù…Ù„ÛŒ Ø§Ù„Ø²Ø§Ù…ÛŒ Ø§Ø³Øª'
+        'message' => 'شماره موبایل الزامی است'
     ]);
     exit;
 }
 
-// ØªØ¨Ø¯ÛŒÙ„ Ø§Ø¹Ø¯Ø§Ø¯ ÙØ§Ø±Ø³ÛŒ Ùˆ Ø¹Ø±Ø¨ÛŒ Ø¨Ù‡ Ø§Ù†Ú¯Ù„ÛŒØ³ÛŒ
-$nationalCode = convertPersianToEnglish($nationalCode);
+// تبدیل اعداد فارسی و عربی به انگلیسی
+$phone = convertPersianToEnglish($phone);
 
-// Ø§Ø¹ØªØ¨Ø§Ø±Ø³Ù†Ø¬ÛŒ Ú©Ø¯ Ù…Ù„ÛŒ (10 Ø±Ù‚Ù…)
-if (!preg_match('/^\d{10}$/', $nationalCode)) {
+// حذف فاصله‌ها و کاراکترهای اضافی
+$phone = preg_replace('/[\s\-\(\)]/', '', $phone);
+
+// اعتبارسنجی شماره موبایل (11 رقم، شروع با 09)
+if (!preg_match('/^09\d{9}$/', $phone)) {
     logApiRequest([
-        'national_code' => $nationalCode,
-        'status' => 'invalid_national_code'
+        'phone' => $phone,
+        'status' => 'invalid_phone'
     ]);
     
     http_response_code(400);
     echo json_encode([
         'success' => false,
-        'message' => 'ÙØ±Ù…Øª Ú©Ø¯ Ù…Ù„ÛŒ Ù†Ø§Ù…Ø¹ØªØ¨Ø± Ø§Ø³Øª'
+        'message' => 'فرمت شماره موبایل نامعتبر است'
     ]);
     exit;
 }
@@ -295,7 +298,8 @@ if (!preg_match('/^\d{10}$/', $nationalCode)) {
 try {
     $db = Database::getInstance();
     
-    // Ø¬Ø³ØªØ¬ÙˆÛŒ Ù…Ø´ØªØ±ÛŒ Ø¨Ø§ Ú©Ø¯ Ù…Ù„ÛŒ
+    // جستجوی مشتری با شماره موبایل
+    // استفاده از تطبیق دقیق و TRIM برای اطمینان از یافتن مشتری
     $db->query("
         SELECT 
             id,
@@ -320,22 +324,26 @@ try {
             notes,
             created_at
         FROM customers
-        WHERE national_id = :national_code
+        WHERE phone = :phone
+           OR TRIM(phone) = :phone_trim
         ORDER BY purchase_date DESC, created_at DESC
-    ", ['national_code' => $nationalCode]);
+    ", [
+        'phone' => $phone,
+        'phone_trim' => trim($phone)
+    ]);
     
     $customers = $db->getAll();
     
     if (empty($customers)) {
         logApiRequest([
-            'national_code' => $nationalCode,
+            'phone' => $phone,
             'status' => 'not_found'
         ]);
         
         echo json_encode([
             'success' => true,
             'has_data' => false,
-            'message' => 'Ù‡ÛŒÚ† Ø®Ø±ÛŒØ¯ÛŒ Ø¨Ø§ Ø§ÛŒÙ† Ú©Ø¯ Ù…Ù„ÛŒ ÛŒØ§ÙØª Ù†Ø´Ø¯',
+            'message' => 'هیچ خریدی با این شماره موبایل یافت نشد',
             'customer' => null,
             'purchases' => [],
             'total_purchases' => 0,
@@ -537,7 +545,7 @@ try {
     ];
     
     logApiRequest([
-        'national_code' => $nationalCode,
+        'phone' => $phone,
         'status' => 'success',
         'purchases_count' => count($formattedPurchases)
     ]);
@@ -557,7 +565,7 @@ try {
     
 } catch (PDOException $e) {
     logApiRequest([
-        'national_code' => $nationalCode,
+        'phone' => $phone ?? 'N/A',
         'status' => 'database_error',
         'error' => $e->getMessage()
     ]);
@@ -571,7 +579,7 @@ try {
     
 } catch (Exception $e) {
     logApiRequest([
-        'national_code' => $nationalCode,
+        'phone' => $phone ?? 'N/A',
         'status' => 'server_error',
         'error' => $e->getMessage()
     ]);
